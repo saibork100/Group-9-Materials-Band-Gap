@@ -15,9 +15,9 @@ teammates own.
   formula_pretty, band_gap + 32 features), band_gap range 0.50–7.12 eV. Produced by
   running Part I + Part II of `BandGapMLProject (1).ipynb` live against the Materials
   Project API with `GROUP_LETTER = "I"`.
-- `features_gB.csv` is an **instructor-provided example** (confirmed with the user),
-  sampled under a different group letter — kept only as a format reference, not part
-  of this group's submission.
+- `features_gB.csv` (an instructor-provided example under a different group letter)
+  has been removed from the repo — was only ever a format reference, not part of
+  this group's submission.
 - **Task 2 — in progress.** `PCA_gI.ipynb` has been created as a self-contained
   notebook implementing the user's own mechanical pipeline doc
   (`TASK2_PCA_PIPELINE.md`):
@@ -49,7 +49,6 @@ teammates own.
 
 - `BandGapMLProject (1).ipynb` — original monolithic source notebook (Parts I–III).
 - `features_gI.csv` — Task 1 deliverable, done.
-- `features_gB.csv` — instructor example, reference only, not for submission.
 - `PCA_gI.ipynb` — Task 2 deliverable skeleton; mechanical steps 1–3 done, K pending.
 - `TASK_STRUCTURE.md` — full task/deliverables checklist (source of truth for status).
 - `TASK2_PCA_PIPELINE.md` — the PCA mechanical-pipeline reference doc.

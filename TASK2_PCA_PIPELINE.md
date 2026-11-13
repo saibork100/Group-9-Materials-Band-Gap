@@ -2,7 +2,7 @@
 
 Mechanical pipeline to go from `features_gI.csv` to the three PCA-reduced datasets required for Task 2. The code below shows the *syntax and steps*; the actual choice of K (number of components) and its justification are your group's own decision — not something to outsource.
 
-> ⚠️ Note: use `features_gI.csv` (regenerated with `GROUP_LETTER = "I"`) — not `features_gB.csv`, which is an instructor-provided example sampled under a different group letter and is not part of this group's submission.
+> ⚠️ Note: use `features_gI.csv` (regenerated with `GROUP_LETTER = "I"`) — this group's own sample, not an instructor-provided example under a different group letter.
 
 ## 1. Load and split the data (70/20/10)
 

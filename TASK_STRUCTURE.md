@@ -28,8 +28,9 @@ Build an ML model that predicts the electronic bandgap of inorganic oxides from 
 
 **Status:** ✅ Done. `features_gI.csv` generated with `GROUP_LETTER = "I"`: 2000 rows, 35 columns
 (material_id, formula_pretty, band_gap + 32 features), band_gap range 0.50–7.12 eV.
-`features_gB.csv` (an instructor-provided example under group letter "B") is kept only as a
-reference for expected shape/format — it is not part of this group's submission.
+(An instructor-provided example under group letter "B" was used earlier as a format
+reference and has since been removed from the repo — never part of this group's
+submission.)
 
 ## Task 2. Dimensionality Reduction (PCA)
 

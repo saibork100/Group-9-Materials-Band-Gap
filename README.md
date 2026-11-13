@@ -22,9 +22,9 @@ Result: **`features_gI.csv`** — 2000 oxide compositions, 32 numeric features p
 Sampled specifically for group letter `I` (`GROUP_LETTER = "I"`), so this dataset is
 unique to this group.
 
-`features_gB.csv` is an instructor-provided example (a different group letter) kept
-only as a reference for the expected output shape — it is not part of this group's
-data or submission.
+(An instructor-provided example under a different group letter was used earlier as a
+reference for the expected output shape, but has since been removed — not part of
+this group's data or submission.)
 
 ### Task 2 — Dimensionality reduction with PCA (in progress)
 
@@ -59,7 +59,6 @@ started. See `TASK_STRUCTURE.md` for the full breakdown.
 - `BandGapMLProject (1).ipynb` — original monolithic notebook (Parts I–III: data
   extraction, feature engineering, an earlier PCA exploration).
 - `features_gI.csv` — Task 1 output (this group's data).
-- `features_gB.csv` — instructor example, reference only.
 - `PCA_gI.ipynb` — Task 2 notebook (mechanical steps done, K pending).
 - `train_reduced_gI.csv`, `validation_reduced_gI.csv`, `test_reduced_gI.csv` — Task 2
   output datasets (currently stale, to be regenerated — see above).
